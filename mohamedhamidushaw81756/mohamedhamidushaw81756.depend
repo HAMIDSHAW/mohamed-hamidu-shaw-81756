@@ -1,0 +1,49 @@
+# depslib dependency file v1.0
+1779310955 source:c:\users\chern\onedrive\desktop\mohamedhamidushaw81756\appointment.cpp
+	"Appointment.h"
+
+1779310955 c:\users\chern\onedrive\desktop\mohamedhamidushaw81756\appointment.h
+	<iostream>
+	"Patient.h"
+	"Doctor.h"
+	"Prescription.h"
+
+1779310955 c:\users\chern\onedrive\desktop\mohamedhamidushaw81756\patient.h
+	<iostream>
+
+1779310955 c:\users\chern\onedrive\desktop\mohamedhamidushaw81756\doctor.h
+	<iostream>
+
+1779310955 c:\users\chern\onedrive\desktop\mohamedhamidushaw81756\prescription.h
+	<iostream>
+
+1779310955 source:c:\users\chern\onedrive\desktop\mohamedhamidushaw81756\doctor.cpp
+	"Doctor.h"
+
+1779310955 source:c:\users\chern\onedrive\desktop\mohamedhamidushaw81756\main.cpp
+	<iostream>
+	<string>
+	<limits>
+	<iomanip>
+	"Patient.h"
+	"Doctor.h"
+	"Appointment.h"
+	"Prescription.h"
+	"OutpatientService.h"
+
+1779310955 c:\users\chern\onedrive\desktop\mohamedhamidushaw81756\outpatientservice.h
+	<vector>
+	<iostream>
+	"Patient.h"
+	"Doctor.h"
+	"Appointment.h"
+
+1779310955 source:c:\users\chern\onedrive\desktop\mohamedhamidushaw81756\outpatientservice.cpp
+	"OutpatientService.h"
+
+1779310955 source:c:\users\chern\onedrive\desktop\mohamedhamidushaw81756\patient.cpp
+	"Patient.h"
+
+1779310955 source:c:\users\chern\onedrive\desktop\mohamedhamidushaw81756\prescription.cpp
+	"Prescription.h"
+
